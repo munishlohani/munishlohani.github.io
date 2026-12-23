@@ -12,6 +12,6 @@
       <i class="fa-brands fa-spotify"></i>
       <span>jukebox</span>
     </button>
-    <div class="spotify-navbar-preview" data-spotify-player data-spotify-embeds='{{ site.data.spotify.embeds | jsonify | escape }}'></div>
+    <div class="spotify-navbar-preview" data-spotify-player data-spotify-embeds="{{ site.data.spotify.embeds | jsonify | escape }}"></div>
   </div>
 {%- endif -%}

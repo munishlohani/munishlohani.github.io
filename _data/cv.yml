@@ -1,18 +1,13 @@
 cv:
   name: Munish Prasad Lohani
-  label: Student
   email: munish.lohani@duke.edu
   location: Kunshan, CN
-  image: ""
-  summary:
 
   social_networks:
-
     - network: GitHub
       username: munishlohani
     - network: LinkedIn
       username: munish-lohani
-
 
   sections:
     Education:
@@ -20,13 +15,11 @@ cv:
         location: Kunshan, Suzhou, China
         url: https://www.dukekunshan.edu.cn
         area: Applied Mathematics and Computational Science (Computer Science Track)
-        studyType: Bachelor of Science
+        degree: Bachelor of Science
         start_date: 2024
         end_date: 2028
         score: ""
         courses: ""
-
-
 
     Experience:
       - company: Cambridge Machine Learning Systems Lab, University of Cambridge
@@ -74,15 +67,13 @@ cv:
         end_date: 2024
         summary: Chief Designer for the library's promotional posters and videos, coordinating design work among student workers.
 
-
-
     Awards:
-      - title: Summer Research Scholar
+      - name: Summer Research Scholar
         date: 2026
         awarder: Duke Kunshan University
         summary: Selected as a Summer Research Scholar for two consecutive years (2025, 2026)
 
-      - title: Dean's List
+      - name: Dean's List
         date: 2025
         awarder: Duke Kunshan University
         summary: Included on Duke Kunshan University's Dean's List for the Fall Term 2025
@@ -95,54 +86,30 @@ cv:
           - Munish Prasad Lohani
           - Yufeng Miao
           - Bing Luo
-        publisher: ICLR 2026 (Poster)
-        releaseDate: 2026
+        journal: ICLR 2026 (Poster)
+        date: 2026
         url: https://openreview.net/forum?id=r0L9GwlnzP
 
     Skills:
-      - name: Languages
+      - label: Languages
         icon: fa-solid fa-code
-        keywords:
-          - Python
-          - Java
+        details: Python, Java
 
-      - name: Machine Learning
+      - label: Machine Learning
         icon: fa-solid fa-cubes
-        keywords:
-          - PyTorch
-          - scikit-learn
-          - NumPy
-          - pandas
-          - verl
+        details: PyTorch, scikit-learn, NumPy, pandas, verl
 
-      - name: LLM Systems
+      - label: LLM Systems
         icon: fa-solid fa-cubes
-        keywords:
-          - vLLM
-          - SGLang
-          - LiteLLM
-          - LangChain
-          - LangGraph
-          - DSPy
+        details: vLLM, SGLang, LiteLLM, LangChain, LangGraph, DSPy
 
-      - name: Backend & Infrastructure
+      - label: Backend & Infrastructure
         icon: fa-solid fa-server
-        keywords:
-          - Django
-          - FastAPI
-          - Docker
-          - Redis
-          - Celery
-          - Git
-          - Linux
+        details: Django, FastAPI, Docker, Redis, Celery, Git, Linux
 
-      - name: Design Tools
+      - label: Design Tools
         icon: fa-solid fa-pen-nib
-        keywords:
-          - Adobe Photoshop
-          - Adobe InDesign
-          - Adobe Premiere Pro
-          - Canva
+        details: Adobe Photoshop, Adobe InDesign, Adobe Premiere Pro, Canva
 
     Languages:
       - name: Nepali

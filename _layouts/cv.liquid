@@ -125,14 +125,15 @@ layout: default
         {% if cv.sections.Experience %}
           {% assign experience = cv.sections.Experience %}
         {% else %}
-          {% assign experience = "" | split: "," %}
+          {% assign experience = '' | split: ',' %}
         {% endif %}
         {% if cv.sections.Volunteer %}
           {% assign volunteer = cv.sections.Volunteer %}
         {% else %}
-          {% assign volunteer = "" | split: "," %}
+          {% assign volunteer = '' | split: ',' %}
         {% endif %}
-        {% assign combined_experience = experience | concat: volunteer %}        {% if combined_experience.size > 0 %}
+        {% assign combined_experience = experience | concat: volunteer %}
+        {% if combined_experience.size > 0 %}
           <a class="anchor" id="experience"></a>
           <div class="card mt-3 p-3">
             <h3 class="card-title font-weight-medium">Experience</h3>
