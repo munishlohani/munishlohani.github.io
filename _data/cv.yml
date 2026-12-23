@@ -1,7 +1,7 @@
 cv:
   name: Munish Prasad Lohani
   label: Student
-  email: munish.lohani@gmail.com
+  email: munish.lohani@duke.edu
   location: Kunshan, CN
   image: ""
   summary:
@@ -16,10 +16,10 @@ cv:
 
   sections:
     Education:
-      - institution: Duke Kunshan University
+      - institution: Duke University / Duke Kunshan University
         location: Kunshan, Suzhou, China
         url: https://www.dukekunshan.edu.cn
-        area: Applied Mathematics and Computational Sciences, Computer Science Track
+        area: Applied Mathematics and Computational Science (Computer Science Track)
         studyType: Bachelor of Science
         start_date: 2024
         end_date: 2028
@@ -29,19 +29,36 @@ cv:
 
 
     Experience:
+      - company: Cambridge Machine Learning Systems Lab, University of Cambridge
+        position: Research Collaborator, TTRL
+        start_date: 2026
+        end_date: present
+        summary: Investigating how automatically generated rubrics can provide reliable reward signals for multi-step LLM agent trajectories.
+        highlights:
+          - Integrated AdaRubric and independently implemented Oracle-Free GCPC (GCPC-OF) for checklist generation and evidence-grounded trajectory evaluation.
+          - Built a blind evaluation pipeline for 160 trajectories across AgentRewardBench and MCPMark with abstention-aware scoring and uncertainty intervals.
+          - Developed concurrent experiment infrastructure with checkpoint recovery, failure isolation, and standardized outputs.
+
       - company: Duke Kunshan University
-        position: Student Developer, ChatDKU
+        position: Student Lead, ChatDKU
         location: Kunshan, Suzhou, China
         start_date: 2025
         end_date: present
-        summary: Backend and infrastructure work on ChatDKU, an agentic RAG assistant for university knowledge — tool serving, long-term memory, and evaluation.
+        summary: Lead 10 student developers on ChatDKU, a university assistant that has received 4,456 queries from 536 users, and coordinate with five university offices.
+        highlights:
+          - Designed and deployed a dedicated tool execution server and built persistent memory for retrieving context across sessions.
+          - Migrated the backend from Flask to Django, containerized services with Docker, and integrated Shibboleth SSO.
+          - Maintain Redis and Celery, run Locust load tests with 45 concurrent users, and build RAG evaluation infrastructure for comparing models and retrieval configurations.
 
       - company: Duke Kunshan University
         position: Research Assistant, Edge Intelligence Lab
         location: Kunshan, Suzhou, China
         start_date: 2025
         end_date: present
-        summary: Benchmarking memory-augmented LLM agents and building evaluation datasets for information-seeking agents.
+        summary: Co-developed SeekBench (ICLR 2026), a benchmark with 190 expert-annotated trajectories and over 1,800 reasoning steps.
+        highlights:
+          - Curated evaluation datasets and contributed step-level annotation guidelines, quality control, and error analysis for evidence grounding, error recovery, and calibration.
+          - Compare memory-augmented agents with retrieval-augmented and memory-free baselines and study why agents fail to use retrieved memories.
 
       - company: Duke Kunshan University
         position: Core Member, Computer Science Club
@@ -80,7 +97,7 @@ cv:
           - Bing Luo
         publisher: ICLR 2026 (Poster)
         releaseDate: 2026
-        url: https://arxiv.org/abs/2509.22391
+        url: https://openreview.net/forum?id=r0L9GwlnzP
 
     Skills:
       - name: Languages
@@ -89,29 +106,33 @@ cv:
           - Python
           - Java
 
-      - name: Libraries and Frameworks
+      - name: Machine Learning
         icon: fa-solid fa-cubes
         keywords:
-          - Pandas
-          - NumPy
-          - Seaborn
+          - PyTorch
           - scikit-learn
+          - NumPy
+          - pandas
+          - verl
+
+      - name: LLM Systems
+        icon: fa-solid fa-cubes
+        keywords:
+          - vLLM
+          - SGLang
+          - LiteLLM
           - LangChain
           - LangGraph
           - DSPy
-          - VERL
-          - PyTorch
-          - Flask
-          - Django
-          - FastAPI
 
-      - name: Infrastructure
+      - name: Backend & Infrastructure
         icon: fa-solid fa-server
         keywords:
+          - Django
+          - FastAPI
           - Docker
           - Redis
           - Celery
-          - Locust
           - Git
           - Linux
 
