@@ -6,7 +6,7 @@ subtitle:
 
 profile:
   align: right
-  image: mpl_12.jpg
+  image: mpl_12.jpeg
   image_circular: false # crops the image to make it circular
   more_info: >
 
@@ -25,7 +25,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-**Hi,你好, and नमस्ते**! I'm **Munish**, an undergraduate student at [Duke Kunshan University](https://www.dukekunshan.edu.cn/) studying [Applied Mathematics and Computational Sciences with a track in Computer Science](https://ugstudies.dukekunshan.edu.cn/majors/applied-mathematics-and-computational-sciences-with-tracks-in-computer-science-and-mathematics/).
+**Hi,你好, and नमस्ते**! I'm **Munish**, a dual-degree undergraduate student at [Duke Kunshan University](https://www.dukekunshan.edu.cn/) and [Duke University](http://duke.edu/) studying [Applied Mathematics and Computational Sciences with a track in Computer Science](https://ugstudies.dukekunshan.edu.cn/majors/applied-mathematics-and-computational-sciences-with-tracks-in-computer-science-and-mathematics/).
 
 I'm interested in building agentic systems that combine reasoning, retrieval, and learning. My current work focuses on agentic AI and retrieval-augmented generation, where I design, develop, and evaluate systems for more effective information retrieval and reasoning. Outside of research, I enjoy building reliable backend infrastructure for AI applications, and I'm particularly interested in reinforcement learning for sequential decision making and its applications to intelligent systems.
 
